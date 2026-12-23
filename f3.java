@@ -27,6 +27,8 @@ public class GradeCalculator {
         String result = student.calculateGrade(marks);
 
         System.out.println("Marks: " + marks);
+         System.out.println("Marks: " + marks);
+          System.out.println("Marks: " + marks);
         System.out.println("Grade: " + result);
     }
 }
